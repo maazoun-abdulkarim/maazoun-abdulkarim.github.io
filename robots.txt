@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
 Disallow: /panel
-Sitemap: https://maazoun-abdulkarim.github.io/sitemap.xml
